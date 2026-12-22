@@ -230,6 +230,19 @@
    ],
    "release_dates": [
     {
+     "human": "TBD",
+     "id": 992792,
+     "platform": {
+      "abbreviation": "XONE",
+      "id": 49,
+      "name": "Xbox One"
+     },
+     "release_region": {
+      "id": 2,
+      "region": "north_america"
+     }
+    },
+    {
      "date": 1323907200,
      "human": "Dec 15, 2011",
      "id": 904880,
@@ -307,20 +320,6 @@
       "abbreviation": "X360",
       "id": 12,
       "name": "Xbox 360"
-     },
-     "release_region": {
-      "id": 2,
-      "region": "north_america"
-     }
-    },
-    {
-     "date": 1327968000,
-     "human": "Jan 31, 2012",
-     "id": 303421,
-     "platform": {
-      "abbreviation": "XONE",
-      "id": 49,
-      "name": "Xbox One"
      },
      "release_region": {
       "id": 2,
@@ -4424,6 +4423,20 @@
      }
     },
     {
+     "date": 946598400,
+     "human": "1999",
+     "id": 996982,
+     "platform": {
+      "abbreviation": "PS1",
+      "id": 7,
+      "name": "PlayStation"
+     },
+     "release_region": {
+      "id": 7,
+      "region": "asia"
+     }
+    },
+    {
      "date": 1253750400,
      "human": "Sep 24, 2009",
      "id": 805933,
@@ -4480,9 +4493,9 @@
      }
     },
     {
-     "date": 1261612800,
-     "human": "Dec 24, 2009",
-     "id": 805932,
+     "date": 1265241600,
+     "human": "Feb 04, 2010",
+     "id": 996983,
      "platform": {
       "abbreviation": "PS3",
       "id": 9,
@@ -4494,9 +4507,9 @@
      }
     },
     {
-     "date": 1261612800,
-     "human": "Dec 24, 2009",
-     "id": 805934,
+     "date": 1265241600,
+     "human": "Feb 04, 2010",
+     "id": 996984,
      "platform": {
       "abbreviation": "PSP",
       "id": 38,
@@ -4775,9 +4788,65 @@
      }
     },
     {
+     "date": 1239321600,
+     "human": "Apr 10, 2009",
+     "id": 1005232,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 5,
+      "region": "japan"
+     }
+    },
+    {
+     "date": 1239321600,
+     "human": "Apr 10, 2009",
+     "id": 1005227,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 5,
+      "region": "japan"
+     }
+    },
+    {
+     "date": 1241136000,
+     "human": "May 01, 2009",
+     "id": 1005231,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
+     }
+    },
+    {
+     "date": 1241136000,
+     "human": "May 01, 2009",
+     "id": 1005226,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
+     }
+    },
+    {
      "date": 1243900800,
      "human": "Jun 02, 2009",
-     "id": 705537,
+     "id": 1005233,
      "platform": {
       "abbreviation": "PS3",
       "id": 9,
@@ -4805,7 +4874,35 @@
     {
      "date": 1244073600,
      "human": "Jun 04, 2009",
-     "id": 705538,
+     "id": 1005229,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 3,
+      "region": "australia"
+     }
+    },
+    {
+     "date": 1244073600,
+     "human": "Jun 04, 2009",
+     "id": 1005230,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 4,
+      "region": "new_zealand"
+     }
+    },
+    {
+     "date": 1244073600,
+     "human": "Jun 04, 2009",
+     "id": 1005234,
      "platform": {
       "abbreviation": "PS3",
       "id": 9,
@@ -4828,6 +4925,62 @@
      "release_region": {
       "id": 1,
       "region": "europe"
+     }
+    },
+    {
+     "date": 1244073600,
+     "human": "Jun 04, 2009",
+     "id": 1005224,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 3,
+      "region": "australia"
+     }
+    },
+    {
+     "date": 1244073600,
+     "human": "Jun 04, 2009",
+     "id": 1005225,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 4,
+      "region": "new_zealand"
+     }
+    },
+    {
+     "date": 1298332800,
+     "human": "Feb 22, 2011",
+     "id": 1005228,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
+     }
+    },
+    {
+     "date": 1298332800,
+     "human": "Feb 22, 2011",
+     "id": 1005223,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
      }
     }
    ],
@@ -6293,7 +6446,6 @@
   },
   {
    "collections": [
-    5134,
     9007
    ],
    "cover": {
@@ -7081,6 +7233,7 @@
   },
   {
    "collections": [
+    39,
     4248
    ],
    "cover": {
@@ -7121,7 +7274,7 @@
     {
      "date": 1477353600,
      "human": "Oct 25, 2016",
-     "id": 52423,
+     "id": 1011651,
      "platform": {
       "abbreviation": "Vita",
       "id": 46,
@@ -7135,7 +7288,7 @@
     {
      "date": 1477353600,
      "human": "Oct 25, 2016",
-     "id": 106919,
+     "id": 1011647,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -7149,7 +7302,7 @@
     {
      "date": 1477526400,
      "human": "Oct 27, 2016",
-     "id": 52426,
+     "id": 1011652,
      "platform": {
       "abbreviation": "Vita",
       "id": 46,
@@ -7163,7 +7316,7 @@
     {
      "date": 1477526400,
      "human": "Oct 27, 2016",
-     "id": 52425,
+     "id": 1011648,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -7177,7 +7330,7 @@
     {
      "date": 1477612800,
      "human": "Oct 28, 2016",
-     "id": 58815,
+     "id": 1011650,
      "platform": {
       "abbreviation": "Vita",
       "id": 46,
@@ -7191,7 +7344,7 @@
     {
      "date": 1477612800,
      "human": "Oct 28, 2016",
-     "id": 106920,
+     "id": 1011649,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -7205,7 +7358,7 @@
     {
      "date": 1511222400,
      "human": "Nov 21, 2017",
-     "id": 125621,
+     "id": 1011646,
      "platform": {
       "abbreviation": "PC",
       "id": 6,
@@ -7277,21 +7430,7 @@
     {
      "date": 1388016000,
      "human": "Dec 26, 2013",
-     "id": 242842,
-     "platform": {
-      "abbreviation": "PS3",
-      "id": 9,
-      "name": "PlayStation 3"
-     },
-     "release_region": {
-      "id": 7,
-      "region": "asia"
-     }
-    },
-    {
-     "date": 1388016000,
-     "human": "Dec 26, 2013",
-     "id": 243847,
+     "id": 1011658,
      "platform": {
       "abbreviation": "PS3",
       "id": 9,
@@ -7303,9 +7442,23 @@
      }
     },
     {
+     "date": 1388016000,
+     "human": "Dec 26, 2013",
+     "id": 1011659,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 7,
+      "region": "asia"
+     }
+    },
+    {
      "date": 1395100800,
      "human": "Mar 18, 2014",
-     "id": 242843,
+     "id": 1011657,
      "platform": {
       "abbreviation": "PS3",
       "id": 9,
@@ -7319,7 +7472,7 @@
     {
      "date": 1395100800,
      "human": "Mar 18, 2014",
-     "id": 243848,
+     "id": 1011665,
      "platform": {
       "abbreviation": "Vita",
       "id": 46,
@@ -7333,7 +7486,7 @@
     {
      "date": 1395360000,
      "human": "Mar 21, 2014",
-     "id": 242844,
+     "id": 1011660,
      "platform": {
       "abbreviation": "PS3",
       "id": 9,
@@ -7347,7 +7500,7 @@
     {
      "date": 1395360000,
      "human": "Mar 21, 2014",
-     "id": 243849,
+     "id": 1011666,
      "platform": {
       "abbreviation": "Vita",
       "id": 46,
@@ -7361,7 +7514,7 @@
     {
      "date": 1431388800,
      "human": "May 12, 2015",
-     "id": 242848,
+     "id": 1011664,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -7375,21 +7528,7 @@
     {
      "date": 1431561600,
      "human": "May 14, 2015",
-     "id": 242849,
-     "platform": {
-      "abbreviation": "PS4",
-      "id": 48,
-      "name": "PlayStation 4"
-     },
-     "release_region": {
-      "id": 5,
-      "region": "japan"
-     }
-    },
-    {
-     "date": 1431561600,
-     "human": "May 14, 2015",
-     "id": 242850,
+     "id": 1011662,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -7401,9 +7540,23 @@
      }
     },
     {
+     "date": 1431561600,
+     "human": "May 14, 2015",
+     "id": 1011663,
+     "platform": {
+      "abbreviation": "PS4",
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     "release_region": {
+      "id": 5,
+      "region": "japan"
+     }
+    },
+    {
      "date": 1431648000,
      "human": "May 15, 2015",
-     "id": 242851,
+     "id": 1011661,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -7417,7 +7570,7 @@
     {
      "date": 1463011200,
      "human": "May 12, 2016",
-     "id": 242852,
+     "id": 1011656,
      "platform": {
       "abbreviation": "PC",
       "id": 6,
@@ -7431,7 +7584,7 @@
     {
      "date": 1554940800,
      "human": "Apr 11, 2019",
-     "id": 242856,
+     "id": 1011669,
      "platform": {
       "abbreviation": "XONE",
       "id": 49,
@@ -7445,7 +7598,7 @@
     {
      "date": 1554940800,
      "human": "Apr 11, 2019",
-     "id": 242853,
+     "id": 1011654,
      "platform": {
       "abbreviation": "Switch",
       "id": 130,
@@ -7459,21 +7612,7 @@
     {
      "date": 1555372800,
      "human": "Apr 16, 2019",
-     "id": 242857,
-     "platform": {
-      "abbreviation": "XONE",
-      "id": 49,
-      "name": "Xbox One"
-     },
-     "release_region": {
-      "id": 2,
-      "region": "north_america"
-     }
-    },
-    {
-     "date": 1555372800,
-     "human": "Apr 16, 2019",
-     "id": 242858,
+     "id": 1011667,
      "platform": {
       "abbreviation": "XONE",
       "id": 49,
@@ -7487,11 +7626,11 @@
     {
      "date": 1555372800,
      "human": "Apr 16, 2019",
-     "id": 242854,
+     "id": 1011668,
      "platform": {
-      "abbreviation": "Switch",
-      "id": 130,
-      "name": "Nintendo Switch"
+      "abbreviation": "XONE",
+      "id": 49,
+      "name": "Xbox One"
      },
      "release_region": {
       "id": 2,
@@ -7501,7 +7640,7 @@
     {
      "date": 1555372800,
      "human": "Apr 16, 2019",
-     "id": 242855,
+     "id": 1011653,
      "platform": {
       "abbreviation": "Switch",
       "id": 130,
@@ -7510,6 +7649,20 @@
      "release_region": {
       "id": 1,
       "region": "europe"
+     }
+    },
+    {
+     "date": 1555372800,
+     "human": "Apr 16, 2019",
+     "id": 1011655,
+     "platform": {
+      "abbreviation": "Switch",
+      "id": 130,
+      "name": "Nintendo Switch"
+     },
+     "release_region": {
+      "id": 2,
+      "region": "north_america"
      }
     },
     {
@@ -8064,11 +8217,12 @@
     }
    ],
    "slug": "final-fantasy-the-4-heroes-of-light",
-   "summary": "With FINAL FANTASY: The 4 Heroes of Light, the FINAL FANTASY series is rendered anew as an epic storybook adventure by the creators of the FINAL FANTASY III and FINAL FANTASY IV Nintendo DS remakes. Players will enter a beautiful fairy-tale world featuring illustrations and character designs by acclaimed character designer Akihiko Yoshida (FINAL FANTASY III for DS, FINAL FANTASY XII).",
+   "summary": "With Final Fantasy: The 4 Heroes of Light, the Final Fantasy series is rendered anew as an epic storybook adventure by the creators of the Final Fantasy III and Final Fantasy IV Nintendo DS remakes. Players will enter a beautiful fairy-tale world featuring illustrations and character designs by acclaimed character designer Akihiko Yoshida (Final Fantasy III for DS, Final Fantasy XII).",
    "url": "https://www.igdb.com/games/final-fantasy-the-4-heroes-of-light"
   },
   {
    "collections": [
+    39,
     5134,
     9007
    ],
@@ -8550,8 +8704,8 @@
     9277
    ],
    "cover": {
-    "id": 114288,
-    "image_id": "co2g6o"
+    "id": 652409,
+    "image_id": "codzeh"
    },
    "first_release_date": 1499731200,
    "franchise": 4,
@@ -8559,8 +8713,8 @@
     4
    ],
    "game_type": {
-    "id": 10,
-    "type": "Expanded Game"
+    "id": 9,
+    "type": "Remaster"
    },
    "id": 19455,
    "name": "Final Fantasy XII: The Zodiac Age",
@@ -8720,6 +8874,9 @@
    "url": "https://www.igdb.com/games/final-fantasy-xii-the-zodiac-age"
   },
   {
+   "collections": [
+    7708
+   ],
    "cover": {
     "id": 98244,
     "image_id": "co23t0"
@@ -9406,27 +9563,32 @@
      "abbreviation": "iOS",
      "id": 39,
      "name": "iOS"
+    },
+    {
+     "abbreviation": "Mobile",
+     "id": 55,
+     "name": "Legacy Mobile Device"
     }
    ],
    "release_dates": [
     {
      "date": 1201478400,
      "human": "Jan 28, 2008",
-     "id": 355083,
+     "id": 904552,
      "platform": {
-      "abbreviation": "PSP",
-      "id": 38,
-      "name": "PlayStation Portable"
+      "abbreviation": "Mobile",
+      "id": 55,
+      "name": "Legacy Mobile Device"
      },
      "release_region": {
-      "id": 8,
-      "region": "worldwide"
+      "id": 5,
+      "region": "japan"
      }
     },
     {
-     "date": 1229904000,
-     "human": "Dec 22, 2008",
-     "id": 794991,
+     "date": 1229990400,
+     "human": "Dec 23, 2008",
+     "id": 904550,
      "platform": {
       "abbreviation": "iOS",
       "id": 39,
@@ -9477,6 +9639,20 @@
      "release_region": {
       "id": 2,
       "region": "north_america"
+     }
+    },
+    {
+     "date": 1256774400,
+     "human": "Oct 29, 2009",
+     "id": 904551,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
      }
     },
     {
@@ -9757,6 +9933,11 @@
      "abbreviation": "Switch",
      "id": 130,
      "name": "Nintendo Switch"
+    },
+    {
+     "abbreviation": "Switch 2",
+     "id": 508,
+     "name": "Nintendo Switch 2"
     }
    ],
    "release_dates": [
@@ -9969,6 +10150,20 @@
       "id": 8,
       "region": "worldwide"
      }
+    },
+    {
+     "date": 1784764800,
+     "human": "Jul 23, 2026",
+     "id": 1010591,
+     "platform": {
+      "abbreviation": "Switch 2",
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
     }
    ],
    "slug": "final-fantasy-x-2-hd-remaster",
@@ -10025,6 +10220,11 @@
      "abbreviation": "Switch",
      "id": 130,
      "name": "Nintendo Switch"
+    },
+    {
+     "abbreviation": "Switch 2",
+     "id": 508,
+     "name": "Nintendo Switch 2"
     }
    ],
    "release_dates": [
@@ -10148,6 +10348,20 @@
       "abbreviation": "Switch",
       "id": 130,
       "name": "Nintendo Switch"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1784764800,
+     "human": "Jul 23, 2026",
+     "id": 1010590,
+     "platform": {
+      "abbreviation": "Switch 2",
+      "id": 508,
+      "name": "Nintendo Switch 2"
      },
      "release_region": {
       "id": 8,
@@ -15467,6 +15681,9 @@
    "url": "https://www.igdb.com/games/before-crisis-final-fantasy-vii"
   },
   {
+   "collections": [
+    39
+   ],
    "cover": {
     "id": 87611,
     "image_id": "co1vln"
@@ -17901,9 +18118,6 @@
     "id": 132926,
     "image_id": "co2uke"
    },
-   "expanded_games": [
-    19455
-   ],
    "first_release_date": 1186444800,
    "franchises": [
     4
@@ -17938,6 +18152,9 @@
      }
     }
    ],
+   "remasters": [
+    19455
+   ],
    "slug": "final-fantasy-xii-international-zodiac-job-system",
    "summary": "The game takes place in the fictional location of Ivalice, where the empires of Archadia and Rozarria are waging an endless war. Dalmasca, a small kingdom, is caught between the warring nations. When Dalmasca becomes annexed by Archadia, its princess, Ashe, creates a resistance movement. During the struggle, she meets Vaan, a young adventurer who dreams of commanding an airship. They are quickly joined by a band of allies; together, they rally against the tyranny of the Archadian Empire.\n\nIn this new version of XII, there are 12 different layouts of the license board based on different jobs you can give the characters, opening up a whole new level of complexity to add to the epic show-stopper. Other goodies include a 16:9 view mode that enables widescreen viewing and a new bonus DVD.",
    "url": "https://www.igdb.com/games/final-fantasy-xii-international-zodiac-job-system"
@@ -17956,12 +18173,11 @@
     4
    ],
    "game_type": {
-    "id": 1,
-    "type": "DLC"
+    "id": 0,
+    "type": "Main Game"
    },
    "id": 131995,
    "name": "Final Fantasy IV: Interlude",
-   "parent_game": 21779,
    "platforms": [
     {
      "abbreviation": "PSP",
@@ -18369,6 +18585,63 @@
    "url": "https://www.igdb.com/games/final-fantasy-xiv-online-starter-edition",
    "version_parent": 386,
    "version_title": "Starter Edition"
+  },
+  {
+   "cover": {
+    "id": 189952,
+    "image_id": "co42kg"
+   },
+   "first_release_date": 1499731200,
+   "franchises": [
+    4
+   ],
+   "game_type": {
+    "id": 0,
+    "type": "Main Game"
+   },
+   "id": 136364,
+   "name": "Final Fantasy XII: The Zodiac Age - Collector's Edition",
+   "platforms": [
+    {
+     "abbreviation": "PS4",
+     "id": 48,
+     "name": "PlayStation 4"
+    }
+   ],
+   "release_dates": [
+    {
+     "date": 1499731200,
+     "human": "Jul 11, 2017",
+     "id": 662837,
+     "platform": {
+      "abbreviation": "PS4",
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     "release_region": {
+      "id": 2,
+      "region": "north_america"
+     }
+    },
+    {
+     "date": 1499731200,
+     "human": "Jul 11, 2017",
+     "id": 662838,
+     "platform": {
+      "abbreviation": "PS4",
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     "release_region": {
+      "id": 1,
+      "region": "europe"
+     }
+    }
+   ],
+   "slug": "final-fantasy-xii-the-zodiac-age-collectors-edition",
+   "url": "https://www.igdb.com/games/final-fantasy-xii-the-zodiac-age-collectors-edition",
+   "version_parent": 19455,
+   "version_title": "Collector's Edition"
   },
   {
    "cover": {
@@ -27622,7 +27895,7 @@
     "id": 313403,
     "image_id": "co6ptn"
    },
-   "first_release_date": 1241827200,
+   "first_release_date": 1257724800,
    "franchises": [
     4
    ],
@@ -27652,13 +27925,41 @@
    ],
    "release_dates": [
     {
-     "date": 1241827200,
-     "human": "May 09, 2009",
-     "id": 488538,
+     "date": 1257724800,
+     "human": "Nov 09, 2009",
+     "id": 1001023,
      "platform": {
       "abbreviation": "PC",
       "id": 6,
       "name": "PC (Microsoft Windows)"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1257724800,
+     "human": "Nov 09, 2009",
+     "id": 1001025,
+     "platform": {
+      "abbreviation": "PS2",
+      "id": 8,
+      "name": "PlayStation 2"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1257724800,
+     "human": "Nov 09, 2009",
+     "id": 1001024,
+     "platform": {
+      "abbreviation": "X360",
+      "id": 12,
+      "name": "Xbox 360"
      },
      "release_region": {
       "id": 8,
@@ -27678,7 +27979,7 @@
     "id": 313405,
     "image_id": "co6ptp"
    },
-   "first_release_date": 1287619200,
+   "first_release_date": 1277078400,
    "franchises": [
     4
    ],
@@ -27708,6 +28009,34 @@
    ],
    "release_dates": [
     {
+     "date": 1277078400,
+     "human": "Jun 21, 2010",
+     "id": 1001026,
+     "platform": {
+      "abbreviation": "PS2",
+      "id": 8,
+      "name": "PlayStation 2"
+     },
+     "release_region": {
+      "id": 2,
+      "region": "north_america"
+     }
+    },
+    {
+     "date": 1277078400,
+     "human": "Jun 21, 2010",
+     "id": 1001027,
+     "platform": {
+      "abbreviation": "X360",
+      "id": 12,
+      "name": "Xbox 360"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
      "date": 1287619200,
      "human": "Oct 21, 2010",
      "id": 488542,
@@ -27734,7 +28063,7 @@
     "id": 313406,
     "image_id": "co6ptq"
    },
-   "first_release_date": 1292112000,
+   "first_release_date": 1283904000,
    "franchises": [
     4
    ],
@@ -27764,13 +28093,41 @@
    ],
    "release_dates": [
     {
-     "date": 1292112000,
-     "human": "Dec 12, 2010",
-     "id": 488543,
+     "date": 1283904000,
+     "human": "Sep 08, 2010",
+     "id": 1010256,
      "platform": {
       "abbreviation": "PC",
       "id": 6,
       "name": "PC (Microsoft Windows)"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1283904000,
+     "human": "Sep 08, 2010",
+     "id": 1010257,
+     "platform": {
+      "abbreviation": "PS2",
+      "id": 8,
+      "name": "PlayStation 2"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1283904000,
+     "human": "Sep 08, 2010",
+     "id": 1010258,
+     "platform": {
+      "abbreviation": "X360",
+      "id": 12,
+      "name": "Xbox 360"
      },
      "release_region": {
       "id": 8,
@@ -29570,6 +29927,34 @@
      }
     },
     {
+     "date": 1308873600,
+     "human": "Jun 24, 2011",
+     "id": 1005235,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
+     }
+    },
+    {
+     "date": 1308873600,
+     "human": "Jun 24, 2011",
+     "id": 1005236,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
+     }
+    },
+    {
      "date": 1323129600,
      "human": "Dec 06, 2011",
      "id": 874167,
@@ -29735,6 +30120,34 @@
      "release_region": {
       "id": 1,
       "region": "europe"
+     }
+    },
+    {
+     "date": 1308873600,
+     "human": "Jun 24, 2011",
+     "id": 1005237,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
+     }
+    },
+    {
+     "date": 1308873600,
+     "human": "Jun 24, 2011",
+     "id": 1005238,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 9,
+      "region": "korea"
      }
     },
     {
@@ -31692,20 +32105,6 @@
    ],
    "release_dates": [
     {
-     "date": 1228003200,
-     "human": "Nov 30, 2008",
-     "id": 739803,
-     "platform": {
-      "abbreviation": "3DS",
-      "id": 37,
-      "name": "Nintendo 3DS"
-     },
-     "release_region": {
-      "id": 8,
-      "region": "worldwide"
-     }
-    },
-    {
      "date": 1499817600,
      "human": "Jul 12, 2017",
      "id": 739802,
@@ -32821,8 +33220,8 @@
     39
    ],
    "cover": {
-    "id": 511697,
-    "image_id": "coaytt"
+    "id": 632744,
+    "image_id": "codk88"
    },
    "first_release_date": 1036022400,
    "franchises": [
@@ -32840,6 +33239,16 @@
      "abbreviation": "PS1",
      "id": 7,
      "name": "PlayStation"
+    },
+    {
+     "abbreviation": "PS3",
+     "id": 9,
+     "name": "PlayStation 3"
+    },
+    {
+     "abbreviation": "PSP",
+     "id": 38,
+     "name": "PlayStation Portable"
     }
    ],
    "release_dates": [
@@ -32883,6 +33292,34 @@
      "release_region": {
       "id": 2,
       "region": "north_america"
+     }
+    },
+    {
+     "date": 1245801600,
+     "human": "Jun 24, 2009",
+     "id": 997902,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 5,
+      "region": "japan"
+     }
+    },
+    {
+     "date": 1245801600,
+     "human": "Jun 24, 2009",
+     "id": 997903,
+     "platform": {
+      "abbreviation": "PSP",
+      "id": 38,
+      "name": "PlayStation Portable"
+     },
+     "release_region": {
+      "id": 5,
+      "region": "japan"
      }
     }
    ],
@@ -33514,7 +33951,7 @@
     }
    ],
    "slug": "final-fantasy-vii--11",
-   "summary": "In addition to graphical resolution improvements to the previous port, this re-release of the PC version of Final Fantasy VII also featured cloud saving, as well as unlockable achievements and a Character Booster feature.",
+   "summary": "Final Fantasy VII is a role-playing game set in a post-modern, steampunk world where technology and fantasy elements coexist. Players control Cloud Strife, an ex-soldier who joins the eco-terrorist group AVALANCHE to oppose Shinra Inc., a corporation draining the planet's life energy. The game features turn-based combat with an active time element, a customizable Materia system for abilities, and unique Limit Break attacks for each character. Players explore 3D environments, engage in various mini-games, and uncover a complex plot involving Cloud's mysterious past and a powerful threat to the world. As the story progresses, players gain access to different vehicles, allowing them to explore new areas and uncover additional content.\n\nIn addition to graphical resolution improvements to the previous port, this re-release of the PC version of Final Fantasy VII also featured cloud saving, as well as unlockable achievements and a Character Booster feature.",
    "url": "https://www.igdb.com/games/final-fantasy-vii--11"
   },
   {
@@ -33838,7 +34275,7 @@
     "id": 586500,
     "image_id": "cockjo"
    },
-   "first_release_date": 1798761600,
+   "first_release_date": 1803340800,
    "franchises": [
     4
    ],
@@ -33883,9 +34320,9 @@
    ],
    "release_dates": [
     {
-     "date": 1798761600,
-     "human": "Jan 2027",
-     "id": 903417,
+     "date": 1802995200,
+     "human": "Feb 19, 2027",
+     "id": 993342,
      "platform": {
       "abbreviation": "PC",
       "id": 6,
@@ -33897,9 +34334,9 @@
      }
     },
     {
-     "date": 1798761600,
-     "human": "Jan 2027",
-     "id": 903419,
+     "date": 1802995200,
+     "human": "Feb 19, 2027",
+     "id": 993340,
      "platform": {
       "abbreviation": "Mac",
       "id": 14,
@@ -33911,9 +34348,9 @@
      }
     },
     {
-     "date": 1798761600,
-     "human": "Jan 2027",
-     "id": 903416,
+     "date": 1802995200,
+     "human": "Feb 19, 2027",
+     "id": 993343,
      "platform": {
       "abbreviation": "PS4",
       "id": 48,
@@ -33925,9 +34362,9 @@
      }
     },
     {
-     "date": 1798761600,
-     "human": "Jan 2027",
-     "id": 903415,
+     "date": 1802995200,
+     "human": "Feb 19, 2027",
+     "id": 993344,
      "platform": {
       "abbreviation": "PS5",
       "id": 167,
@@ -33939,9 +34376,9 @@
      }
     },
     {
-     "date": 1798761600,
-     "human": "Jan 2027",
-     "id": 903418,
+     "date": 1802995200,
+     "human": "Feb 19, 2027",
+     "id": 993345,
      "platform": {
       "abbreviation": "Series X|S",
       "id": 169,
@@ -33953,9 +34390,93 @@
      }
     },
     {
-     "date": 1798761600,
-     "human": "Jan 2027",
-     "id": 903430,
+     "date": 1802995200,
+     "human": "Feb 19, 2027",
+     "id": 993341,
+     "platform": {
+      "abbreviation": "Switch 2",
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 984803,
+     "platform": {
+      "abbreviation": "PC",
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 984801,
+     "platform": {
+      "abbreviation": "Mac",
+      "id": 14,
+      "name": "Mac"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 984804,
+     "platform": {
+      "abbreviation": "PS4",
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 984805,
+     "platform": {
+      "abbreviation": "PS5",
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 984806,
+     "platform": {
+      "abbreviation": "Series X|S",
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 984802,
      "platform": {
       "abbreviation": "Switch 2",
       "id": 508,
@@ -33975,6 +34496,7 @@
    "collections": [
     39,
     5134,
+    9007,
     9321
    ],
    "cover": {
@@ -34302,6 +34824,7 @@
     "id": 577515,
     "image_id": "cocdm3"
    },
+   "first_release_date": 1370908800,
    "franchises": [
     4
    ],
@@ -34318,9 +34841,345 @@
      "name": "PlayStation 3"
     }
    ],
+   "release_dates": [
+    {
+     "date": 1370908800,
+     "human": "Jun 11, 2013",
+     "id": 997552,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 2,
+      "region": "north_america"
+     }
+    },
+    {
+     "date": 1373932800,
+     "human": "Jul 16, 2013",
+     "id": 976432,
+     "platform": {
+      "abbreviation": "PS3",
+      "id": 9,
+      "name": "PlayStation 3"
+     },
+     "release_region": {
+      "id": 5,
+      "region": "japan"
+     }
+    }
+   ],
    "slug": "final-fantasy-xiii-2-dlc-bundle-pack",
    "summary": "A pack of DLCs for Final Fantasy XIII-2, including all the DLC story content and some weapons, costumes and battles.",
    "url": "https://www.igdb.com/games/final-fantasy-xiii-2-dlc-bundle-pack"
+  },
+  {
+   "cover": {
+    "id": 586522,
+    "image_id": "cockka"
+   },
+   "first_release_date": 1803340800,
+   "franchises": [
+    4
+   ],
+   "game_type": {
+    "id": 0,
+    "type": "Main Game"
+   },
+   "id": 411355,
+   "name": "Final Fantasy XIV: Evercold - Collector's Edition",
+   "platforms": [
+    {
+     "abbreviation": "PC",
+     "id": 6,
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "abbreviation": "Mac",
+     "id": 14,
+     "name": "Mac"
+    },
+    {
+     "abbreviation": "PS4",
+     "id": 48,
+     "name": "PlayStation 4"
+    },
+    {
+     "abbreviation": "PS5",
+     "id": 167,
+     "name": "PlayStation 5"
+    },
+    {
+     "abbreviation": "Series X|S",
+     "id": 169,
+     "name": "Xbox Series X|S"
+    },
+    {
+     "abbreviation": "Switch 2",
+     "id": 508,
+     "name": "Nintendo Switch 2"
+    }
+   ],
+   "release_dates": [
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 997567,
+     "platform": {
+      "abbreviation": "PC",
+      "id": 6,
+      "name": "PC (Microsoft Windows)"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 997565,
+     "platform": {
+      "abbreviation": "Mac",
+      "id": 14,
+      "name": "Mac"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 997568,
+     "platform": {
+      "abbreviation": "PS4",
+      "id": 48,
+      "name": "PlayStation 4"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 997569,
+     "platform": {
+      "abbreviation": "PS5",
+      "id": 167,
+      "name": "PlayStation 5"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 997570,
+     "platform": {
+      "abbreviation": "Series X|S",
+      "id": 169,
+      "name": "Xbox Series X|S"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    },
+    {
+     "date": 1803340800,
+     "human": "Feb 23, 2027",
+     "id": 997566,
+     "platform": {
+      "abbreviation": "Switch 2",
+      "id": 508,
+      "name": "Nintendo Switch 2"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    }
+   ],
+   "slug": "final-fantasy-xiv-evercold-collectors-edition",
+   "url": "https://www.igdb.com/games/final-fantasy-xiv-evercold-collectors-edition",
+   "version_parent": 399337,
+   "version_title": "Collector's Edition"
+  },
+  {
+   "cover": {
+    "id": 604442,
+    "image_id": "cocye2"
+   },
+   "first_release_date": 1608595200,
+   "franchises": [
+    4
+   ],
+   "game_type": {
+    "id": 13,
+    "type": "Pack / Addon"
+   },
+   "id": 419209,
+   "name": "Super Smash Bros. Ultimate: Barret's Outfit",
+   "parent_game": 90101,
+   "platforms": [
+    {
+     "abbreviation": "Switch",
+     "id": 130,
+     "name": "Nintendo Switch"
+    }
+   ],
+   "release_dates": [
+    {
+     "date": 1608595200,
+     "human": "Dec 22, 2020",
+     "id": 968100,
+     "platform": {
+      "abbreviation": "Switch",
+      "id": 130,
+      "name": "Nintendo Switch"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    }
+   ],
+   "slug": "super-smash-bros-ultimate-barrets-outfit--1",
+   "url": "https://www.igdb.com/games/super-smash-bros-ultimate-barrets-outfit--1"
+  },
+  {
+   "cover": {
+    "id": 604448,
+    "image_id": "cocye8"
+   },
+   "first_release_date": 1608595200,
+   "franchises": [
+    4
+   ],
+   "game_type": {
+    "id": 13,
+    "type": "Pack / Addon"
+   },
+   "id": 419211,
+   "name": "Super Smash Bros. Ultimate: Tifa's Outfit",
+   "parent_game": 90101,
+   "platforms": [
+    {
+     "abbreviation": "Switch",
+     "id": 130,
+     "name": "Nintendo Switch"
+    }
+   ],
+   "release_dates": [
+    {
+     "date": 1608595200,
+     "human": "Dec 22, 2020",
+     "id": 968101,
+     "platform": {
+      "abbreviation": "Switch",
+      "id": 130,
+      "name": "Nintendo Switch"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    }
+   ],
+   "slug": "super-smash-bros-ultimate-tifas-outfit",
+   "url": "https://www.igdb.com/games/super-smash-bros-ultimate-tifas-outfit"
+  },
+  {
+   "cover": {
+    "id": 604451,
+    "image_id": "cocyeb"
+   },
+   "first_release_date": 1608595200,
+   "franchises": [
+    4
+   ],
+   "game_type": {
+    "id": 13,
+    "type": "Pack / Addon"
+   },
+   "id": 419213,
+   "name": "Super Smash Bros. Ultimate: Aerith's Outfit",
+   "parent_game": 90101,
+   "platforms": [
+    {
+     "abbreviation": "Switch",
+     "id": 130,
+     "name": "Nintendo Switch"
+    }
+   ],
+   "release_dates": [
+    {
+     "date": 1608595200,
+     "human": "Dec 22, 2020",
+     "id": 968106,
+     "platform": {
+      "abbreviation": "Switch",
+      "id": 130,
+      "name": "Nintendo Switch"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    }
+   ],
+   "slug": "super-smash-bros-ultimate-aeriths-outfit",
+   "url": "https://www.igdb.com/games/super-smash-bros-ultimate-aeriths-outfit"
+  },
+  {
+   "cover": {
+    "id": 604453,
+    "image_id": "cocyed"
+   },
+   "first_release_date": 1608595200,
+   "franchises": [
+    4
+   ],
+   "game_type": {
+    "id": 13,
+    "type": "Pack / Addon"
+   },
+   "id": 419214,
+   "name": "Super Smash Bros. Ultimate: Chocobo Hat",
+   "parent_game": 90101,
+   "platforms": [
+    {
+     "abbreviation": "Switch",
+     "id": 130,
+     "name": "Nintendo Switch"
+    }
+   ],
+   "release_dates": [
+    {
+     "date": 1608595200,
+     "human": "Dec 22, 2020",
+     "id": 968107,
+     "platform": {
+      "abbreviation": "Switch",
+      "id": 130,
+      "name": "Nintendo Switch"
+     },
+     "release_region": {
+      "id": 8,
+      "region": "worldwide"
+     }
+    }
+   ],
+   "slug": "super-smash-bros-ultimate-chocobo-hat--1",
+   "url": "https://www.igdb.com/games/super-smash-bros-ultimate-chocobo-hat--1"
   }
  ]
 }

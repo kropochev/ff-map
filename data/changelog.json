@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "date": "2026-12-22",
+  "details": "2011-03-24",
+  "event": "added",
+  "id": 131995,
+  "name": "Final Fantasy IV: Interlude"
+ },
+ {
+  "date": "2026-12-22",
+  "details": "2027-01-01 → 2027-02-23",
+  "event": "date_changed",
+  "id": 399337,
+  "name": "Final Fantasy XIV: Evercold"
+ },
+ {
+  "date": "2026-12-22",
+  "details": "Mobile",
+  "event": "platform_added",
+  "id": 21207,
+  "name": "Crystal Defenders"
+ },
+ {
+  "date": "2026-12-22",
+  "details": "PS3, PSP",
+  "event": "platform_added",
+  "id": 380632,
+  "name": "Final Fantasy"
+ },
+ {
+  "date": "2026-12-22",
+  "details": "Switch 2",
+  "event": "platform_added",
+  "id": 21899,
+  "name": "Final Fantasy X HD Remaster"
+ },
+ {
+  "date": "2026-12-22",
+  "details": "Switch 2",
+  "event": "platform_added",
+  "id": 21880,
+  "name": "Final Fantasy X-2 HD Remaster"
+ }
+]
