@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Final Fantasy: series map</title>
+  <meta name="description" content="An interactive map of the Final Fantasy series on a timeline: originals, remakes, remasters, ports, and spin-offs.">
+  <link rel="stylesheet" href="style.css">
+  <script src="vendor/d3-7.9.0.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="title">Final Fantasy <span>series map</span></h1>
+    <div class="search">
+      <label for="search-input" class="sr-only">Search games</label>
+      <input id="search-input" type="search" placeholder="Search by title…" list="search-list" autocomplete="off">
+      <datalist id="search-list"></datalist>
+    </div>
+    <nav class="actions">
+      <button type="button" id="btn-filters" aria-expanded="false" aria-controls="filters">Filters</button>
+      <button type="button" id="btn-news">What's new <span id="news-count" class="badge" hidden></span></button>
+      <button type="button" id="btn-collection" aria-expanded="false" aria-controls="collection-menu">Collection</button>
+      <button type="button" id="btn-fit" title="Fit the whole map">Fit map</button>
+    </nav>
+  </header>
+
+  <section id="filters" class="dropdown filters" hidden>
+    <fieldset>
+      <legend>Type</legend>
+      <div id="filter-types" class="checks"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Platform</legend>
+      <select id="filter-platform"><option value="">All platforms</option></select>
+    </fieldset>
+    <fieldset>
+      <legend>Years</legend>
+      <div class="years">
+        <input id="filter-from" type="number" inputmode="numeric" aria-label="From year">
+        <span>–</span>
+        <input id="filter-to" type="number" inputmode="numeric" aria-label="To year">
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Collection</legend>
+      <select id="filter-owned">
+        <option value="">All games</option>
+        <option value="have">Owned</option>
+        <option value="want">Want</option>
+        <option value="none">Unmarked</option>
+      </select>
+    </fieldset>
+    <fieldset>
+      <legend>Links</legend>
+      <div id="edge-legend" class="legend"></div>
+    </fieldset>
+    <button type="button" id="filter-reset">Reset</button>
+  </section>
+
+  <section id="collection-menu" class="dropdown collection-menu" hidden>
+    <p id="collection-stats"></p>
+    <button type="button" id="btn-export">Export JSON</button>
+    <label class="button-like">Import JSON<input id="import-file" type="file" accept="application/json,.json" hidden></label>
+    <p class="hint">Marks stay in this browser. Export them to move the collection to another device.</p>
+  </section>
+
+  <main id="map" aria-label="Game map on a timeline">
+    <svg id="svg" role="application" aria-label="Map. Use the mouse wheel to zoom, drag to pan, and Tab to move between games." tabindex="0"></svg>
+    <div id="status" class="status" role="status">Loading data…</div>
+    <div id="tooltip" class="tooltip" hidden></div>
+  </main>
+
+  <aside id="panel" class="panel" hidden aria-labelledby="panel-title">
+    <button type="button" class="panel-close" id="panel-close" aria-label="Close">×</button>
+    <div id="panel-body"></div>
+  </aside>
+
+  <dialog id="news-dialog" aria-labelledby="news-title">
+    <form method="dialog" class="dialog-head">
+      <h2 id="news-title">What's new</h2>
+      <button aria-label="Close">×</button>
+    </form>
+    <ul id="news-list" class="news-list"></ul>
+  </dialog>
+
+  <footer class="footer">
+    Data: <a href="https://www.igdb.com" target="_blank" rel="noopener">IGDB.com</a>.
+    Covers and titles belong to their rights holders.
+    <span id="generated-at"></span>
+  </footer>
+</body>
+</html>

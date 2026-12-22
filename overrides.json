@@ -1,0 +1,20 @@
+{
+  "add_edges": [
+    {"from": 14729, "to": 386, "type": "remake"},
+    {"from": 11169, "to": 144024, "type": "expanded"}
+  ],
+  "remove_edges": [],
+  "exclude": [
+    {"id": 381337, "name": "Final Fantasy VII (Super Famicom, prototype)"},
+    {"id": 350141, "name": "Final Fantasy VII (N64, tech demo)"},
+    {"id": 2406, "name": "Final Fantasy VII (Famicom, unofficial port)"}
+  ],
+  "patch": {
+    "426": {"name": "Final Fantasy VI", "lane_title": "Final Fantasy VI"},
+    "393025": {"name": "Final Fantasy VII (JP)", "lane_title": "Final Fantasy VII"},
+    "14729": {"name": "Final Fantasy XIV (2010)", "lane_title": "Final Fantasy XIV"},
+    "386": {"name": "Final Fantasy XIV: A Realm Reborn", "mainline": true},
+    "144024": {"type": "expanded_game"}
+  },
+  "collector_editions": []
+}

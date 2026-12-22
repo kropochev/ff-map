@@ -1,0 +1,19 @@
+{
+  "add_edges": [{"from": 900004, "to": 900007, "type": "related"}],
+  "remove_edges": [],
+  "exclude": [],
+  "patch": {
+    "900003": {"lane_title": "Final Fantasy VII and Remake"}
+  },
+  "collector_editions": [
+    {
+      "title": "Final Fantasy VII Remake Deluxe Edition",
+      "game_id": 900004,
+      "platform": "PS4",
+      "region": "EU",
+      "date": "2020-04-10",
+      "url": "",
+      "note": "Steelbook, artbook, soundtrack"
+    }
+  ]
+}
