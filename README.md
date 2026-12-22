@@ -1,5 +1,7 @@
 # Final Fantasy: series map
 
+**Live site: <https://kropochev.github.io/ff-map/>**
+
 An interactive map of the Final Fantasy series on a timeline: originals, remakes, remasters, ports, expanded editions, expansions, and spin-offs, with the links between them. Data comes from [IGDB](https://www.igdb.com). Details are in [plan.md](plan.md).
 
 ## Local setup
